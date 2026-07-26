@@ -1,0 +1,138 @@
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+.brand-text {
+  letter-spacing: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 100%;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+  height: 100%;
+}
+
+.nav-link:hover {
+  color: #1f2937;
+  background: #f9fafb;
+}
+
+.nav-link.active {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+  background: #eff6ff;
+  font-weight: 600;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 24px;
+  min-height: calc(100vh - 60px - 72px - 48px);
+}
+
+.footer {
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 48px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: #4b5563;
+  font-size: 13px;
+}
+
+.footer-sep { color: #9ca3af; }
+.footer-muted { color: #9ca3af; }
+
+@media (max-width: 640px) {
+  .nav-container {
+    padding: 0 16px;
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding-top: 12px;
+    padding-bottom: 0;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 0;
+  }
+  .nav-link {
+    flex: 1;
+    justify-content: center;
+    padding: 12px 14px;
+    border-bottom-width: 0;
+    border-top: 3px solid transparent;
+  }
+  .nav-link.active {
+    border-top-color: #2563eb;
+    border-bottom-color: transparent;
+  }
+  .main-content {
+    margin: 16px auto;
+    padding: 0 12px;
+  }
+  .footer-container {
+    padding: 16px;
+    font-size: 12px;
+    justify-content: center;
+    text-align: center;
+  }
+}
